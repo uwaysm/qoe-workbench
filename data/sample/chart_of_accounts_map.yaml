@@ -1,0 +1,16 @@
+# Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+'1000': balance_sheet
+'4000': revenue
+'4100': revenue
+'5000': cogs
+'6000': wages
+'6010': wages
+'6100': rent
+'6200': other_opex
+'6210': other_opex
+'6220': other_opex
+'7000': da
+'7100': interest
+'7200': tax
+'8000': non_operating
+'8100': non_operating

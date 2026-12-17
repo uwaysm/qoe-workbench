@@ -1,0 +1,269 @@
+period,account_code,account_name,debit,credit,source
+2024-01,1000,Bank,40650,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,4100,Installation revenue,0,130000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,5000,Materials and contractors,79800,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,6000,Technicians,37000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,6200,Fleet and administration,11000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-01,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,1000,Bank,33704,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,4100,Installation revenue,0,118800,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,5000,Materials and contractors,75096,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,6000,Technicians,37150,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,6200,Fleet and administration,11300,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-02,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,1000,Bank,18638,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,4100,Installation revenue,0,93600,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,5000,Materials and contractors,64512,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,6000,Technicians,37300,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,6200,Fleet and administration,11600,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-03,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,1000,Bank,5892,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,4100,Installation revenue,0,72400,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,5000,Materials and contractors,55608,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,6000,Technicians,37450,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,6200,Fleet and administration,11900,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-04,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,1000,Bank,5366,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,4100,Installation revenue,0,70200,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,5000,Materials and contractors,54684,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,6000,Technicians,37600,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,6200,Fleet and administration,11000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-05,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,1000,Bank,34400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,4100,Installation revenue,0,90000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,5000,Materials and contractors,63000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,6000,Technicians,37750,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,6200,Fleet and administration,11300,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-06,8100,Emergency relief grant,0,18000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,1000,Bank,18734,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,4100,Installation revenue,0,94800,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,5000,Materials and contractors,65016,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,6000,Technicians,37900,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,6200,Fleet and administration,11600,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-07,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,1000,Bank,16428,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,4100,Installation revenue,0,91600,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,5000,Materials and contractors,63672,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,6000,Technicians,38050,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,6200,Fleet and administration,11900,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-08,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,1000,Bank,13002,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,4100,Installation revenue,0,84400,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,5000,Materials and contractors,60648,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,6000,Technicians,38200,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,6200,Fleet and administration,11000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-09,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,1000,Bank,23456,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,4100,Installation revenue,0,103200,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,5000,Materials and contractors,68544,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,6000,Technicians,38350,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,6200,Fleet and administration,11300,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-10,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,1000,Bank,29850,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,4100,Installation revenue,0,115000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,5000,Materials and contractors,73500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,6000,Technicians,38500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,6200,Fleet and administration,11600,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-11,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,1000,Bank,39724,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,4100,Installation revenue,0,132800,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,5000,Materials and contractors,80976,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,6000,Technicians,38650,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,6200,Fleet and administration,11900,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2024-12,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,1000,Bank,44418,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,4100,Installation revenue,0,139600,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,5000,Materials and contractors,83832,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,6000,Technicians,38800,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,6200,Fleet and administration,11000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-01,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,1000,Bank,37472,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,4100,Installation revenue,0,128400,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,5000,Materials and contractors,79128,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,6000,Technicians,38950,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,6200,Fleet and administration,11300,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-02,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,1000,Bank,0,1594,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,4100,Installation revenue,0,103200,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,5000,Materials and contractors,68544,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,6000,Technicians,39100,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,6200,Fleet and administration,11600,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,6220,Legal settlement,24000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-03,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,1000,Bank,9660,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,4100,Installation revenue,0,82000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,5000,Materials and contractors,59640,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,6000,Technicians,39250,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,6200,Fleet and administration,11900,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-04,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,1000,Bank,9134,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,4100,Installation revenue,0,79800,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,5000,Materials and contractors,58716,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,6000,Technicians,39400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,6200,Fleet and administration,11000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-05,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,1000,Bank,32668,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,4100,Installation revenue,0,99600,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,5000,Materials and contractors,67032,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,6000,Technicians,39550,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,6200,Fleet and administration,11300,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-06,8000,Insurance payout,0,12500,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,1000,Bank,22502,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,4100,Installation revenue,0,104400,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,5000,Materials and contractors,69048,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,6000,Technicians,39700,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,6200,Fleet and administration,11600,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-07,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,1000,Bank,20196,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,4100,Installation revenue,0,101200,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,5000,Materials and contractors,67704,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,6000,Technicians,39850,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,6200,Fleet and administration,11900,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-08,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,1000,Bank,13570,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,4100,Installation revenue,0,94000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,5000,Materials and contractors,64680,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,6000,Technicians,40000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,6200,Fleet and administration,11000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,6210,Personal expenses,3200,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-09,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,1000,Bank,27224,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,4100,Installation revenue,0,112800,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,5000,Materials and contractors,72576,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,6000,Technicians,40150,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,6200,Fleet and administration,11300,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-10,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,1000,Bank,33618,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,4100,Installation revenue,0,124600,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,5000,Materials and contractors,77532,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,6000,Technicians,40300,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,6200,Fleet and administration,11600,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-11,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,1000,Bank,43492,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,4000,Service revenue,0,60000,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,4100,Installation revenue,0,142400,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,5000,Materials and contractors,85008,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,6000,Technicians,40450,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,6010,Owner salary,6000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,6100,Related-party rent,9500,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,6200,Fleet and administration,11900,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,7000,Depreciation,2400,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,7100,Interest income,0,350,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
+2025-12,7200,Income tax,4000,0,Fictional sample • Westwind HVAC Services Pty Ltd • Perth • AUD
