@@ -1,0 +1,78 @@
+<style>
+  #demo-pointer {
+    position:fixed; top:-2px; left:-2px; z-index:2147483645;
+    pointer-events:none; filter:drop-shadow(0 2px 2px #102d4666);
+  }
+  #demo-card {
+    position:fixed; inset:0; z-index:2147483646; pointer-events:none;
+    display:grid; place-items:center; color:#163044; background:#f5f9f8;
+    font:26px/1.45 'DejaVu Sans',sans-serif; transition:opacity .45s;
+  }
+  #demo-sync { position:absolute; top:0; left:0; width:48px; height:48px; background:#505050 }
+  #demo-card:not(.credits) .closing, #demo-card.credits .opening,
+  #demo-card.workbook svg, #demo-card:not(.workbook) section { display:none }
+  #demo-card.credits svg, #demo-card.workbook section { animation:arrive .5s ease-out }
+  @keyframes arrive { from {opacity:0; transform:translateY(12px)} }
+  #demo-card section { margin-bottom:80px; text-align:left }
+  #demo-card strong { font-size:44px; letter-spacing:-1px }
+  #demo-card small { display:block; color:#007361; font-size:24px; font-weight:bold }
+  #demo-card table {
+    width:100%; margin:24px 0; font:inherit; border-collapse:collapse;
+    box-shadow:0 12px 36px #102d4610;
+  }
+  #demo-card td, #demo-card th { padding:19px 32px }
+  #demo-card th { background:#163044; color:white }
+  #demo-card tr:nth-child(even) { background:#e7f4f3 }
+  #demo-card tr:nth-child(odd) { background:white }
+  #demo-card :is(td,th):last-child { text-align:right; font-variant-numeric:tabular-nums }
+  #demo-card td:last-child { color:#007361; font-weight:bold }
+  [data-testid="stMainBlockContainer"] { padding-bottom:450px !important }
+  #demo-footer {
+    position:fixed; inset:auto 0 0; height:146px; pointer-events:none;
+    background:linear-gradient(transparent, white 42%); z-index:9999;
+  }
+</style>
+<div id="demo-footer"></div>
+<svg id="demo-pointer" width="26" height="32" style="transform:translate(-50px,-50px)">
+  <path d="M2 2 L3 25 L9 19 L14 30 L19 28 L14 17 L23 17 Z"
+        fill="#163044" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+</svg>
+<div id="demo-card">
+  <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"
+       text-anchor="middle" font-family="DejaVu Sans" fill="#163044">
+    <defs>
+      <radialGradient id="paper" r="72%">
+        <stop stop-color="#ffffff" offset="0.36"/>
+        <stop stop-color="#def1ed" offset="1"/>
+      </radialGradient>
+      <pattern id="ledger" width="60" height="60" patternUnits="userSpaceOnUse">
+        <circle cx="30" cy="30" r="2" fill="#007361" opacity=".14"/>
+      </pattern>
+    </defs>
+    <rect width="1600" height="1000" fill="url(#paper)"/>
+    <path fill="url(#ledger)" d="M0 0H540L0 540Z M1600 1000H1060L1600 460Z"/>
+    <g transform="translate(680 160)">
+      <path d="M0 130H240 M32 54H54 M86 14H106 M138 72H158 M190 58H208"
+            stroke="#87aaa9" stroke-width="3"/>
+      <rect x="2" y="53" width="32" height="76" rx="4"/>
+      <rect x="53" y="13" width="34" height="41" rx="4" fill="#008574"/>
+      <rect x="104" y="13" width="34" height="60" rx="4" fill="#cc583c"/>
+      <rect x="156" y="57" width="34" height="16" rx="4" fill="#008574"/>
+      <rect x="206" y="57" width="32" height="72" rx="4"/>
+    </g>
+    <text x="800" y="380" font-size="23" letter-spacing="3" font-weight="bold" fill="#007361">DUE DILIGENCE · SEARCH FUNDS &amp; PRIVATE EQUITY</text>
+    <text x="800" y="500" font-size="80" font-weight="bold" letter-spacing="-3">Quality of Earnings Workbench</text>
+    <g class="opening" font-size="32">
+      <text x="800" y="592">Trace reported earnings to the profit a new owner could expect.</text>
+      <text x="800" y="766" font-weight="bold">Uways Minty</text>
+    </g>
+    <g class="closing">
+      <text x="800" y="600" font-size="44" font-weight="bold" fill="#007361">github.com/uwaysm/qoe-workbench</text>
+      <text x="800" y="755" font-size="32" font-weight="bold">Built by Uways Minty</text>
+      <text x="800" y="810" font-size="25">Sample data is fictional</text>
+    </g>
+    <rect x="755" y="683" width="90" height="5" rx="2.5" fill="#007361"/>
+  </svg>
+  <section></section>
+  <div id="demo-sync"></div>
+</div>

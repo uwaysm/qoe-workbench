@@ -1,0 +1,56 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "If you bought this business tomorrow, how much of last year's profit could you expect to earn again?",
+    "caption": "How much profit could a buyer expect to keep?"
+  },
+  {
+    "id": "overview",
+    "action": "show_earnings",
+    "narration": "This fictional Perth business reported nearly three hundred and sixty five thousand dollars in earnings. After adjustments, that falls by nine thousand three hundred dollars.",
+    "caption": "Reported EBITDA of $364,960 falls to $355,660"
+  },
+  {
+    "id": "detail",
+    "action": "show_evidence",
+    "narration": "Each adjustment gives a reason and points to the original accounts. In March, the business paid twenty four thousand dollars to settle a dispute.",
+    "caption": "The $24,000 settlement traces back to line 304"
+  },
+  {
+    "id": "toggle",
+    "action": "exclude_settlement",
+    "narration": "What if similar costs come up again? Untick this box and adjusted earnings drop to just under three hundred and thirty two thousand dollars.",
+    "caption": "Keeping the cost brings adjusted earnings down to $331,660"
+  },
+  {
+    "id": "bridge",
+    "action": "show_bridge",
+    "narration": "Let's treat the settlement as a one off again. The chart shows how paying a market salary to replace the owner cuts earnings by forty eight thousand dollars.",
+    "caption": "Replacing the owner at market rates costs $48,000 more"
+  },
+  {
+    "id": "charts",
+    "action": "show_trends",
+    "narration": "Sales peak in summer. Look at the sharp dip in the green line in March, when the settlement squeezed margins.",
+    "caption": "March stands out despite steady gross margins"
+  },
+  {
+    "id": "flags",
+    "action": "show_flags",
+    "narration": "The flags suggest questions for the seller. For instance, why does the business pay more than the local market rent?",
+    "caption": "Ask for evidence of market rent"
+  },
+  {
+    "id": "export",
+    "action": "download_excel",
+    "narration": "One click saves the figures, the evidence references and the flags in Excel, ready for a partner to review.",
+    "caption": "Download the full review in one Excel workbook"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "Explore the project on GitHub and try the sample for yourself.",
+    "caption": "All calculations run locally"
+  }
+]
