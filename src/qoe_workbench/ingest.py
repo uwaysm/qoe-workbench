@@ -53,9 +53,9 @@ def load_ledger(source: Source, kind: str) -> pd.DataFrame:
         raise ValueError("The ledger is empty.")
     require(frame, ["date" if kind == "gl" else "period", "account_code", "debit", "credit"])
     if kind == "gl":
+        if not frame.date.str.fullmatch(r"\d{4}-\d{2}-\d{2}(?:[ T].+)?").all():
+            raise ValueError("Each transaction needs a date in YYYY-MM-DD format.")
         dates = pd.to_datetime(frame["date"], format="ISO8601")
-        if dates.isna().any():
-            raise ValueError("Each transaction needs a date.")
         frame["period"] = dates.dt.strftime("%Y-%m")
     else:
         frame["period"] = periods(frame.period)

@@ -53,6 +53,8 @@ def editor(rows: pd.DataFrame, months: list[str]) -> pd.DataFrame:
     st.caption("Add rows at the bottom or select rows to delete. Untick Include to keep "
                "evidence without applying the amount. Use sde only for the normalised "
                "working-owner salary add-back. Other categories affect adjusted EBITDA.")
+    categories = ["owner", "related-party", "one-off", "personal", "non-operating", "other", "sde"]
+    categories.extend(c for c in rows.category.unique() if c not in categories)
     return st.data_editor(
         rows[["enabled", *FIELDS]], hide_index=True, num_rows="dynamic", width="stretch",
         column_config={
@@ -61,8 +63,7 @@ def editor(rows: pd.DataFrame, months: list[str]) -> pd.DataFrame:
             "direction": st.column_config.SelectboxColumn("Direction", options=list(DIRECTIONS),
                                                         required=True),
             "category": st.column_config.SelectboxColumn(
-                "Category", options=["owner", "related-party", "one-off", "personal",
-                                     "non-operating", "other", "sde", *rows.category.unique()], required=True),
+                "Category", options=categories, required=True),
             "amount": st.column_config.NumberColumn("AUD", min_value=0., step=.01, required=True),
             "rationale": st.column_config.TextColumn("Rationale", width="large", required=True),
             "evidence": st.column_config.TextColumn("Evidence", required=True),
@@ -108,6 +109,12 @@ def show_trends(data: pd.DataFrame) -> None:
 
 
 def main() -> None:
+    st.html("""
+        <style>
+        [data-testid="stMetric"] {container-type: inline-size}
+        [data-testid="stMetricValue"] {font-size: clamp(1rem, 13cqw, 1.8rem)}
+        </style>
+    """)
     st.title("Quality of Earnings Workbench")
     with st.sidebar:
         ledger, rows, multiple, label = inputs()
@@ -119,12 +126,12 @@ def main() -> None:
         edited = editor(rows, sorted(ledger.period.unique()))
     report = analyse(ledger, edited, multiple)
     with kpis:
+        if "unmapped" in ledger.category.values:
+            st.warning("Unmapped accounts excluded from earnings. Check Flags before using these figures.")
         overview(report)
     with bridge:
-        start = report.summary["period"][:7]
         st.subheader("EBITDA bridge")
-        st.plotly_chart(waterfall(report.summary["reported"],
-                                   report.items[report.items.period >= start]))
+        st.plotly_chart(waterfall(report.summary["reported"], report.summary_items))
         st.caption("All months · SDE adds back normalised working-owner pay after EBITDA adjustments.")
         st.dataframe(report.bridge.style.format(aud))
     with trends:

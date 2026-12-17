@@ -13,8 +13,12 @@ def screen(ledger: pd.DataFrame, pnl: pd.DataFrame, items: pd.DataFrame) -> list
     base = abs(pnl.ebitda.sum())
     if active.amount.sum() > base * .2:
         flags.append("Gross adjustments exceed 20% of absolute reported EBITDA.")
-    for row in active[active.category.eq("one-off") & (active.amount > base * .05)].itertuples():
-        flags.append(f"One-off exceeds 5% of absolute reported EBITDA: {row.name} ({row.period}).")
+    # Compare each one-off to its own year so extra history cannot dilute it.
+    annual = pnl.ebitda.groupby(pnl.index.str[:4]).sum().abs()
+    for row in active[active.category.eq("one-off")].itertuples():
+        if row.amount > annual.get(row.period[:4], 0) * .05:
+            flags.append(f"One-off exceeds 5% of absolute reported EBITDA for "
+                         f"{row.period[:4]}: {row.name} ({row.period}).")
     names = ledger.get("account_name", pd.Series(dtype=str))
     if active.category.eq("related-party").any() or names.str.contains(
         r"related[- ]party", case=False, na=False

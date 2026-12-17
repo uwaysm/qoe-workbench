@@ -15,10 +15,11 @@ CATEGORIES = ["revenue", "cogs", "wages", "rent", "other_opex", "da", "interest"
 def map_accounts(ledger: pd.DataFrame, source: Source) -> pd.DataFrame:
     content = source.read_bytes() if isinstance(source, Path) else source.getvalue()
     try:
-        mapping = yaml.safe_load(content)
+        # A code such as 0010 must stay text, even when unquoted.
+        mapping = yaml.load(content, Loader=yaml.BaseLoader)
     except yaml.YAMLError as exc:
         raise ValueError("Invalid YAML account mapping.") from exc
-    if not isinstance(mapping, dict) or not all(v in CATEGORIES for v in mapping.values()):
+    if not isinstance(mapping, dict) or not mapping or any(v not in CATEGORIES for v in mapping.values()):
         raise ValueError("Map account codes to one of " + ", ".join(CATEGORIES))
-    categories = ledger.account_code.map({str(k): v for k, v in mapping.items()})
+    categories = ledger.account_code.map(mapping)
     return ledger.assign(category=categories.fillna("unmapped"))

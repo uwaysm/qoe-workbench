@@ -21,6 +21,12 @@ class Report:
     analysis: pd.DataFrame
     flags: list[str]
     summary: dict[str, str | float]
+    summary_start: str
+
+    @property
+    def summary_items(self) -> pd.DataFrame:
+        """Keep chart adjustments in the same window as the headline figures."""
+        return self.items[self.items.period >= self.summary_start]
 
 
 def analyse(ledger: pd.DataFrame, rows: pd.DataFrame, multiple: float | None = None) -> Report:
@@ -32,6 +38,8 @@ def analyse(ledger: pd.DataFrame, rows: pd.DataFrame, multiple: float | None = N
     start = max(str(last - 11), monthly.index[0])
     window = bridge.loc[start:]
     summary = {"period": f"{start} – {last}", **window.sum().round(2).to_dict()}
+    if "source" in ledger and ledger.source.nunique() == 1:
+        summary["source"] = ledger.source.iloc[0]
     flags = screen(ledger, monthly, items)
     if len(window) != last.ordinal - pd.Period(start, freq="M").ordinal + 1:
         flags.append("Missing months in the summary period. Totals cover available months only.")
@@ -44,7 +52,7 @@ def analyse(ledger: pd.DataFrame, rows: pd.DataFrame, multiple: float | None = N
         else:
             flags.append("Enterprise value needs twelve consecutive months of earnings.")
     return Report(monthly, profit_and_loss(ledger, annual=True), items, bridge,
-                  trends(monthly), flags, summary)
+                  trends(monthly), flags, summary, start)
 
 
 def aud(value: float) -> str:

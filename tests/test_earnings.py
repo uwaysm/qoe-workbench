@@ -41,6 +41,8 @@ def test_bridge_and_valuation(report: Report) -> None:
     assert b.loc["2025-03", "adjustments"] == 22000
     assert report.summary["adjusted"] == 355660
     assert report.summary["enterprise_value"] == 355660 * 4.5
+    recent = waterfall(report.summary["reported"], report.summary_items).data[0]
+    assert recent.y[-1] == 355660
     chart = waterfall(b.reported.sum(), report.items).data[0]
     assert chart.measure[0] == "absolute" and chart.measure[-1] == "total"
     assert sum(chart.y[:-1]) == chart.y[-1] == b.adjusted.sum()
@@ -94,6 +96,8 @@ def test_gaps_and_zero_sales(ledger: pd.DataFrame, rows: pd.DataFrame) -> None:
 
 
 def test_flags(report: Report, ledger: pd.DataFrame) -> None:
+    assert any("Legal settlement" in flag for flag in report.flags)
+    assert not any("Insurance payout" in flag for flag in report.flags)
     for keyword in ["Customer concentration", "Gross adjustments", "Related-party", "margin range"]:
         assert any(keyword in flag for flag in report.flags)
     pnl = report.monthly.iloc[:6].copy()

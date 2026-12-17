@@ -28,5 +28,6 @@ def prepare(rows: pd.DataFrame, months: pd.Index) -> pd.DataFrame:
     if enabled.isna().any():
         raise ValueError("Enabled must be true or false.")
     items["enabled"] = enabled.astype(bool)
-    items["impact"] = items.amount * items.direction.map(DIRECTIONS).astype(float) * items.enabled
+    sign = items.direction.map(DIRECTIONS).astype(float)
+    items["impact"] = items.amount * sign * items.enabled
     return items

@@ -22,6 +22,7 @@ def test_workbook(report: Report) -> None:
                                "Adjustments", "EBITDA bridge", "Revenue and margin analysis", "Flags"]
     assert all(s.freeze_panes == "B2" and s["A1"].font.bold for s in book)
     assert book["Summary"]["D2"].value == 355660
+    assert "Fictional sample" in book["Summary"]["G2"].value
     assert book["EBITDA bridge"].max_row == 25
     assert book["Reported P&L annual"].max_row == 3
     assert "$" in book["EBITDA bridge"]["B2"].number_format
@@ -75,3 +76,21 @@ def test_upload_review() -> None:
     app.file_uploader[2].upload("adjustments.xlsx", stream.getvalue()).run()
     assert not app.exception and not app.error
     assert app.metric[2].value == "$355,660.00"
+
+
+def test_edit_adjustments() -> None:
+    app = AppTest.from_file(str(APP), default_timeout=15).run()
+    editor = app.get("data_editor")[0]
+    names = editor.value["name"]
+    settlement = int(names[names == "Legal settlement"].index[0])
+    holiday = int(names[names == "Private travel"].index[0])
+    app.session_state[editor.proto.id] = {
+        "edited_rows": {settlement: {"enabled": False}},
+        "deleted_rows": [holiday],
+        "added_rows": [{"enabled": True, "period": "2025-12", "amount": 540,
+                        "name": "Sample expense", "category": "one-off", "direction": "add-back",
+                        "rationale": "Fictional sample correction", "evidence": "Sample note"}],
+    }
+    app.run()
+    assert not app.error and not app.exception
+    assert app.metric[2].value == "$329,000.00"  # 355,660 - 24,000 - 3,200 + 540

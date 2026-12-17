@@ -37,7 +37,7 @@ def test_xlsx_codes_and_blank_sides(kind: str) -> None:
     ledger = load_ledger(file, kind)
     assert ledger.net.tolist() == [-.1, -.2, .3]
     assert ledger.period.unique().tolist() == ["2025-02"]
-    mapped = map_accounts(ledger, BytesIO(b'"001": wages'))
+    mapped = map_accounts(ledger, BytesIO(b"001: wages"))
     assert mapped.category.tolist() == ["wages", "unmapped", "unmapped"]
 
 
@@ -59,13 +59,13 @@ def test_bad_tb(text: str, error: str) -> None:
         load_ledger(csv(text), "tb")
 
 
-@pytest.mark.parametrize("date", ["", "2025-02-29", "31/01/2025"])
+@pytest.mark.parametrize("date", ["", "2025-02", "2025-02-29", "31/01/2025"])
 def test_bad_gl_date(date: str) -> None:
     with pytest.raises(ValueError):
         load_ledger(csv(f"date,account_code,debit,credit\n{date},1,0,0"), "gl")
 
 
-@pytest.mark.parametrize("content", [b"4000: sales", b"[", b"4000"])
+@pytest.mark.parametrize("content", [b"{}", b"4000: sales", b"[", b"4000"])
 def test_invalid_mapping(ledger: pd.DataFrame, content: bytes) -> None:
     with pytest.raises(ValueError):
         map_accounts(ledger, BytesIO(content))
