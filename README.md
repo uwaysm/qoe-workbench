@@ -1,8 +1,6 @@
 # Quality of Earnings Workbench
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the Quality of Earnings Workbench dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/7e0a7961-ed5a-4524-8652-208d0ac40129
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 12 sec)](docs/media/demo.mp4)
 
